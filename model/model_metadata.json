@@ -1,0 +1,12 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "training_date": "2026-01-07 11:36:50",
+  "model_type": "LogisticRegression",
+  "vectorizer_type": "TfidfVectorizer",
+  "best_params": "{'memory': None, 'steps': [('tfidf', TfidfVectorizer(max_df=0.9, max_features=5000, ngram_range=(1, 2),\n                stop_words='english', sublinear_tf=True)), ('classifier', LogisticRegression(C=0.1, class_weight='balanced', max_iter=1000,\n                   random_state=42))], 'transform_input': None, 'verbose': False, 'tfidf': TfidfVectorizer(max_df=0.9, max_features=5000, ngram_range=(1, 2),\n                stop_words='english', sublinear_tf=True), 'classifier': LogisticRegression(C=0.1, class_weight='balanced', max_iter=1000,\n                   random_state=42), 'tfidf__analyzer': 'word', 'tfidf__binary': False, 'tfidf__decode_error': 'strict', 'tfidf__dtype': <class 'numpy.float64'>, 'tfidf__encoding': 'utf-8', 'tfidf__input': 'content', 'tfidf__lowercase': True, 'tfidf__max_df': 0.9, 'tfidf__max_features': 5000, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2), 'tfidf__norm': 'l2', 'tfidf__preprocessor': None, 'tfidf__smooth_idf': True, 'tfidf__stop_words': 'english', 'tfidf__strip_accents': None, 'tfidf__sublinear_tf': True, 'tfidf__token_pattern': '(?u)\\\\b\\\\w\\\\w+\\\\b', 'tfidf__tokenizer': None, 'tfidf__use_idf': True, 'tfidf__vocabulary': None, 'classifier__C': 0.1, 'classifier__class_weight': 'balanced', 'classifier__dual': False, 'classifier__fit_intercept': True, 'classifier__intercept_scaling': 1, 'classifier__l1_ratio': None, 'classifier__max_iter': 1000, 'classifier__multi_class': 'deprecated', 'classifier__n_jobs': None, 'classifier__penalty': 'l2', 'classifier__random_state': 42, 'classifier__solver': 'lbfgs', 'classifier__tol': 0.0001, 'classifier__verbose': 0, 'classifier__warm_start': False}",
+  "python_version": "3.14",
+  "sklearn_version": "1.7.2"
+}
